@@ -1,0 +1,31 @@
+{
+  "checked_on": "2026-12-26",
+  "scheme": "Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS)",
+  "law": "Finance Act, 2026, Chapter IV, sections 130 to 144; Rules in Notification 114/2026 (G.S.R. 732(E))",
+  "opens": "2026-08-16",
+  "last_date_form1": "2026-12-31",
+  "valuation_date": "2026-03-31",
+  "limit_untaxed_inr": 10000000,
+  "limit_unreported_inr": 50000000,
+  "rate_untaxed": 0.60,
+  "flat_fee_inr": 100000,
+  "late_interest_per_month": 0.01,
+  "usd_inr": 94.6543,
+  "usd_inr_source": "RBI reference rate of 30 March 2026, given in supplementary FAQ 55",
+  "bma_income_rate": 1.20,
+  "bma_penalty_per_year_inr": 1000000,
+  "small_asset_threshold_inr": 2000000,
+  "cii": {"2001-02":100,"2002-03":105,"2003-04":109,"2004-05":113,"2005-06":117,"2006-07":122,"2007-08":129,"2008-09":137,"2009-10":148,"2010-11":167,"2011-12":184,"2012-13":200,"2013-14":220,"2014-15":240,"2015-16":254,"2016-17":264,"2017-18":272,"2018-19":280,"2019-20":289,"2020-21":301,"2021-22":317,"2022-23":331,"2023-24":348,"2024-25":363,"2025-26":376},
+  "cii_valuation_year_faq": 380,
+  "sources": [
+    {"id":"rules","title":"Rules and Form 1, Notification 114/2026 (official)","url":"https://www.incometaxindia.gov.in/documents/d/guest/notification-no-114-2026-pdf"},
+    {"id":"faq1","title":"FAST-DS FAQs 1 to 50 (official)","url":"https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf"},
+    {"id":"faq2","title":"Supplementary FAQs 51 to 93 (official)","url":"https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf"},
+    {"id":"portal","title":"FAQs on Form 1, e-filing portal (official)","url":"https://www.incometax.gov.in/iec/foportal/newdownloads/form1/of%20fast-ds-faq"},
+    {"id":"s133","title":"Section 133, amount payable (official)","url":"https://www.incometaxindia.gov.in/w/section-133-96"},
+    {"id":"s140","title":"Section 140, where the scheme does not apply (official)","url":"https://www.incometaxindia.gov.in/w/section-140-93"},
+    {"id":"cj","title":"Commentary on the supplementary FAQs, askcasanjay.com (private)","url":"https://askcasanjay.com/blog/fast-ds-supplementary-faqs-november-2026"},
+    {"id":"bt","title":"Rs 20 lakh penalty relief, Business Today (press)","url":"https://www.businesstoday.in/personal-finance/story/bt-explainer-foreign-assets-up-to-rs-20-lakh-when-taxpayers-can-avoid-rs-10-lakh-black-money-act-penalty-573240-2026-12-15"},
+    {"id":"cii","title":"Cost Inflation Index table (private summary of CBDT notifications)","url":"https://www.patronaccounting.com/blog/cost-inflation-index-2026-cii-table"}
+  ]
+}

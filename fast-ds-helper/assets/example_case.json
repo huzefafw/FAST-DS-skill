@@ -1,0 +1,27 @@
+{
+  "label": "Example person (made up)",
+  "as_of": "2026-12-20",
+  "checks": {
+    "resident_in_relevant_years": "yes",
+    "proceeds_of_crime_case": "no",
+    "black_money_assessment_done": "no",
+    "black_money_penalty_done": "no",
+    "form2_already_accepted": "no"
+  },
+  "assets": [
+    {"id": "S1", "description": "Example Corp shares, 2019 lot", "type": "quoted_share", "country": "USA", "currency": "USD", "acquired": "2019-09-15",
+     "quantity": 100, "cost": 9000, "day_low": 148, "day_high": 152, "source": "taxed", "schedule_fa": "missed"},
+    {"id": "S2", "description": "Example Corp shares, 2018 lot", "type": "quoted_share", "country": "USA", "currency": "USD", "acquired": "2018-09-15",
+     "cost": 4000, "sold_on": "2021-02-10", "sale_price": 7000, "source": "taxed", "schedule_fa": "missed"},
+    {"id": "B1", "description": "Savings account opened while working abroad", "type": "bank_account", "country": "USA", "currency": "USD", "acquired": "2014-06-02",
+     "deposits": 21000, "redeposits": 1000, "source": "non_resident", "schedule_fa": "missed"}
+  ],
+  "income": [
+    {"id": "D1", "description": "Dividends", "when": "2020-21", "currency": "USD", "amount": 500, "historic_rate": 73.5, "treatment": "fast_ds"},
+    {"id": "G1", "description": "Gain on the 2018 lot", "when": "2021-02-10", "currency": "USD", "proceeds": 7000, "cost": 4000, "historic_rate": 72.8, "treatment": "fast_ds"}
+  ],
+  "schedule_fa_years": [
+    {"fy": "2019-20", "status": "missed", "peak_inr_without_property": 1900000},
+    {"fy": "2020-21", "status": "missed", "peak_inr_without_property": 2600000}
+  ]
+}
